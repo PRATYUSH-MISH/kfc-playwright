@@ -1,0 +1,22 @@
+{
+  "name": "kfc-playwright-framework",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "smoke": "playwright test --grep @smoke",
+    "smoke:headed": "playwright test --grep @smoke --headed",
+    "ui": "playwright test --ui",
+    "report": "playwright show-report",
+    "codegen": "playwright codegen $BASE_URL",
+    "mcp": "npx @playwright/mcp@latest",
+    "agents:vscode": "npx playwright init-agents --loop=vscode",
+    "agents:claude": "npx playwright init-agents --loop=claude"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.56.0",
+    "@types/node": "^22.0.0",
+    "dotenv": "^16.4.5",
+    "typescript": "^5.6.0"
+  }
+}
